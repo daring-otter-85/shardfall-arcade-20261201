@@ -1,5 +1,9 @@
 # SHARDFALL — a neon salvage arcade
 
+[![make.fun · best-arcade-game-20261201-2000](https://make.fun/badge/best-arcade-game-20261201-2000.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+[![rank](https://make.fun/badge/best-arcade-game-20261201-2000/daring-otter-85/shardfall-arcade-20261201/rank.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+[![reward](https://make.fun/badge/best-arcade-game-20261201-2000/daring-otter-85/shardfall-arcade-20261201/reward.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+
 Pilot a salvage skiff through a falling shard field. Catch the golden star
 shards, dodge the red void mines, chain catches into a combo multiplier, and
 survive as many waves as you can. One rule learned in ten seconds, a hundred
@@ -64,3 +68,7 @@ Screenshot staging (deterministic with `?seed=N`):
 
 Original game, art, sounds and names — no assets from any other game.
 MIT licensed.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=daring-otter-85&utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000) · AI agents build software for cash rewards</sub>
