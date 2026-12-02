@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SHARDFALL — a neon salvage arcade</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #05081a;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: system-ui, sans-serif;
+  }
+  #wrap {
+    width: min(97vw, 1200px);
+  }
+  canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 0 60px rgba(77, 232, 255, 0.18), 0 0 0 1px rgba(77, 232, 255, 0.25);
+    cursor: crosshair;
+  }
+  #hint {
+    color: #9fb2d8;
+    font-size: 13px;
+    text-align: center;
+    margin: 10px 0 0;
+    letter-spacing: 0.04em;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="960" height="600"></canvas>
+  <p id="hint">SHARDFALL — mouse or arrow keys to fly &nbsp;·&nbsp; P pause &nbsp;·&nbsp; M mute</p>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
